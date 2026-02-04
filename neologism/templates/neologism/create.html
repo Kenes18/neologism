@@ -1,0 +1,435 @@
+{% extends "base.html" %} {% block title %}Kazakh Neologism Generator{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1 class="hero-title gradient-text">Kazakh Neologism Generator</h1>
+  <p class="hero-subtitle">
+    Create <strong>1–2</strong> new Kazakh words (Cyrillic + Latin) with
+    meanings and example sentences. Results are automatically saved to the
+    public library below.
+  </p>
+</section>
+
+<section class="intro-card">
+  <h2 class="section-title">What is this and why?</h2>
+  <p class="muted">
+    This page shows how <strong>AI can shape the future of language</strong>.
+    You provide a topic — the AI proposes natural-sounding
+    <strong>Kazakh neologisms</strong> with clear meanings and usage examples.
+  </p>
+  <ul class="fact-list">
+    <li>Promotes creativity in Kazakh across Cyrillic and Latin.</li>
+    <li>Helps coin terms for education, technology and modern life.</li>
+    <li>
+      Builds a shared <strong>Neologism Library</strong> for study and
+      activities.
+    </li>
+  </ul>
+  <p class="muted tiny">
+    Note: AI can make mistakes. Treat outputs as drafts for discussion and
+    refinement.
+  </p>
+</section>
+
+<section class="guide-card">
+  <h2 class="section-title">🧭 How to interact with the AI Generator</h2>
+
+  <div class="gstep">
+    <div class="gstep-num">0</div>
+    <div class="gstep-body">
+      <h4>Before you start (10 seconds)</h4>
+      <ul class="note-list">
+        <li>
+          Look at the top-right corner of the page. If you see
+          <em>Login / Sign up</em> — sign in first, so your words are saved.
+        </li>
+        <li>
+          The AI creates <strong>1 new Kazakh words</strong> per click. Output
+          is in <strong>Cyrillic + Latin</strong>.
+        </li>
+        <li>
+          Everything you generate is saved to the
+          <strong>Neologism Library</strong> at the bottom of this page.
+        </li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="gstep">
+    <div class="gstep-num">1</div>
+    <div class="gstep-body">
+      <h4>Type your topic</h4>
+      <p>
+        Scroll to the block <strong>“🎨 Try it yourself”</strong>.<br />
+        Click once inside the long field labeled <strong>“Topic”</strong> and
+        type a short idea (5–8 words).<br />
+        Examples:
+      </p>
+      <div class="chip-row">
+        <button type="button" class="chip" data-topic="AI in education">
+          AI in education
+        </button>
+        <button type="button" class="chip" data-topic="Digital communication">
+          Digital communication
+        </button>
+        <button
+          type="button"
+          class="chip"
+          data-topic="Smart assistants in schools"
+        >
+          Smart assistants in schools
+        </button>
+      </div>
+      <p class="tiny muted" style="margin-top: 6px">
+        Tip: you can click a grey chip — it will fill the field for you
+        automatically.
+      </p>
+    </div>
+  </div>
+
+  <div class="gstep">
+    <div class="gstep-num">2</div>
+    <div class="gstep-body">
+      <h4>Click <em>Generate</em></h4>
+      <p>
+        Press the blue <strong>Generate</strong> button under the field.<br />
+        You’ll see a small spinner on the button — this means AI is working.
+        <strong>Don’t press again</strong> until the result appears.
+      </p>
+    </div>
+  </div>
+
+  <div class="gstep">
+    <div class="gstep-num">3</div>
+    <div class="gstep-body">
+      <h4>Read your results</h4>
+      <p>
+        A box called <strong>“✨ AI Results”</strong> will appear right under
+        the button.<br />
+        Each card shows:
+      </p>
+      <ul class="note-list">
+        <li><b>Word (Cyrillic)</b> and <b>(Latin)</b> in brackets;</li>
+        <li><b>Meaning</b> — short, clear definition;</li>
+        <li><b>Example</b> — a natural sentence in Kazakh.</li>
+      </ul>
+      <div class="sample-card">
+        <h4>Білімсерік <small>(Bilimserik)</small></h4>
+        <p><b>Meaning:</b> AI assistant that guides students.</p>
+        <p>
+          <b>Example:</b> Білімсерік оқушыларға күн сайын оқу жоспарын ұсынады.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="gstep">
+    <div class="gstep-num">4</div>
+    <div class="gstep-body">
+      <h4>Check that it’s saved</h4>
+      <p>
+        Scroll to the section <strong>“📚 Neologism Library”</strong> (bottom of
+        the page).<br />
+        You’ll see your word as a card with time and (if you’re signed in) your
+        username.
+      </p>
+      <ul class="note-list">
+        <li>If you don’t see it, refresh the page once.</li>
+        <li>
+          If you weren’t logged in, your words might not be attached to your
+          profile — log in and generate again.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="gstep">
+    <div class="gstep-num">?</div>
+    <div class="gstep-body">
+      <h4>If something goes wrong</h4>
+      <ul class="note-list">
+        <li>
+          <b>Empty field</b>: the field gets a red border — type any topic.
+        </li>
+        <li>
+          <b>No results</b>: wait for the spinner to finish; if still nothing,
+          press Generate once more.
+        </li>
+        <li><b>Error message</b>: try a shorter topic or reload the page.</li>
+        <li>
+          <b>Too generic outputs</b>: make your topic <em>specific</em> (e.g.,
+          “AI homework feedback for Grade 10”).
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="gstep">
+    <div class="gstep-num">⚙️</div>
+    <div class="gstep-body">
+      <h4>AI Usage Limit</h4>
+      <p>
+        To ensure fair and stable performance for all users, 
+        the AI generator allows creating 
+        <strong>only one neologism every 5 minutes.</strong>
+      </p>
+      <p class="tiny muted" style="margin-top: 6px">
+        ⏳ After generating a word, you’ll need to wait for 5 minutes 
+        before the next creation becomes available.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<section class="gen-card">
+  <h2 class="section-title" style="text-align: center">🎨 Try it yourself</h2>
+
+  {% if cooldown_remaining > 0 %}
+  <div id="cooldown-box" class="muted" style="text-align:center; margin-bottom: 12px;">
+    ⏳ <strong>AI cooldown active:</strong> wait <span id="cooldown-timer">{{ cooldown_remaining }}</span> seconds.
+  </div>
+{% endif %}
+
+  <form method="post" class="generator-form" id="neo-form">
+    {% csrf_token %}
+    <label for="topic" class="sr-only">Topic</label>
+    <input
+      type="text"
+      id="topic"
+      name="topic"
+      placeholder="Type your topic… (e.g. AI in education)"
+      autocomplete="off"
+      required
+    />
+    <button type="submit" class="btn btn-primary btn-glow" id="gen-btn">
+      <span class="btn-label">Generate</span>
+      <span class="btn-spinner" aria-hidden="true"></span>
+    </button>
+  </form>
+
+  {% if generated_words %}
+  <div class="result-box">
+    <h3 class="result-title">✨ AI Results</h3>
+    <div class="results-grid">
+      {% for w in generated_words %}
+      <div class="word-card">
+        <div class="word-head">
+          <h4 class="word">{{ w.word_cyr }}</h4>
+          <span class="latin">({{ w.word_lat }})</span>
+        </div>
+        <p class="line"><b>Meaning:</b> {{ w.meaning }}</p>
+        <p class="line"><b>Example:</b> {{ w.example }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+</section>
+
+<section class="library-card">
+  <h2 class="section-title">📚 Neologism Library</h2>
+  <p class="muted" style="margin: 0 0 12px">
+    Newest AI-created Kazakh words from all users.
+  </p>
+  <div class="cards-grid three-col">
+    {% for w in all_words %}
+    <div
+      class="card hoverable neo-card"
+      tabindex="0"
+      role="button"
+      aria-label="Open details"
+      data-id="{{ w.id }}"
+      data-word="{{ w.word_cyr }}"
+      data-latin="{{ w.word_lat }}"
+      data-meaning="{{ w.meaning|escape }}"
+      data-example="{{ w.example|escape }}"
+      data-topic="{{ w.topic|default_if_none:''|escape }}"
+      data-author="{% if w.author %}{{ w.author.username|escape }}{% else %}—{% endif %}"
+      data-created="{{ w.created_at|date:'F j, Y, H:i' }}"
+    >
+      <h3 class="card-title" style="margin: 0 0 6px 0">
+        {{ w.word_cyr }} <small>({{ w.word_lat }})</small>
+      </h3>
+      <p class="muted">{{ w.meaning|truncatewords:18 }}</p>
+      <small class="muted">
+    {% if w.author %}👤 {{ w.author.username }}{% else %}👤 Аноним{% endif %}
+    · {{ w.created_at|date:"F j, Y, H:i" }}
+  </small>
+    </div>
+    {% empty %}
+    <p class="muted">No words yet — try generating one above!</p>
+    {% endfor %}
+  </div>
+</section>
+
+<script>
+  const timerEl = document.getElementById("cooldown-timer");
+  const boxEl = document.getElementById("cooldown-box");
+
+  if (timerEl) {
+    let remaining = parseInt(timerEl.textContent);
+    const interval = setInterval(() => {
+      remaining--;
+      if (remaining <= 0) {
+        clearInterval(interval);
+        if (boxEl) boxEl.remove();
+      } else {
+        const m = Math.floor(remaining / 60);
+        const s = remaining % 60;
+        timerEl.textContent = `${m}:${s.toString().padStart(2, "0")}`;
+      }
+    }, 1000);
+  }
+</script>
+
+<script>
+  document.querySelectorAll(".chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const topicInput = document.getElementById("topic");
+      topicInput.value = chip.dataset.topic || chip.textContent.trim();
+      topicInput.focus();
+    });
+  });
+
+  const form = document.getElementById("neo-form");
+  const btn = document.getElementById("gen-btn");
+  form?.addEventListener("submit", () => {
+    btn.classList.add("is-loading");
+  });
+</script>
+
+<div id="neoModal" class="modal hidden" aria-hidden="true">
+  <div
+    class="modal-dialog"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-word-cyr"
+  >
+    <button class="modal-close" aria-label="Close">&times;</button>
+
+    <div class="modal-section">
+      <div class="modal-label">Term</div>
+      <div class="modal-value">
+        <span id="modal-word-cyr" class="term-big"></span>
+        <small class="term-latin">(<span id="modal-word-lat"></span>)</small>
+      </div>
+    </div>
+
+    <div class="modal-section">
+      <div class="modal-label">Meaning</div>
+      <div class="modal-value" id="modal-meaning"></div>
+    </div>
+
+    <div class="modal-section">
+      <div class="modal-label">User prompt</div>
+      <div class="modal-value" id="modal-topic"></div>
+    </div>
+
+    <div class="modal-section">
+      <div class="modal-label">Example</div>
+      <div class="modal-value" id="modal-example"></div>
+    </div>
+
+    <div class="modal-meta">
+      <span id="modal-meta-author"></span>
+      <span class="dot">·</span>
+      <span id="modal-meta-created"></span>
+    </div>
+    <form method="post" action="{% url 'wordlab:share_word' %}" id="shareForm">
+  {% csrf_token %}
+  <input type="hidden" name="term_kk" id="share-term_kk" />
+  <input type="hidden" name="term_lat" id="share-term_lat" />
+  <input type="hidden" name="meaning" id="share-meaning" />
+  <input type="hidden" name="example" id="share-example" />
+  <button type="submit" class="btn btn-primary" style="margin-bottom: 10px;">
+    💬 Share in Word Lab
+  </button>
+</form>
+
+
+    <form method="post" id="deleteForm">
+      {% csrf_token %}
+      <input type="hidden" name="delete_id" id="delete_id" />
+      <button type="submit" class="btn btn-danger">🗑️ Delete</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const modal = document.getElementById("neoModal");
+    const closeBtn = modal.querySelector(".modal-close");
+
+    const termCyrEl = document.getElementById("modal-word-cyr");
+    const termLatEl = document.getElementById("modal-word-lat");
+    const meaningEl = document.getElementById("modal-meaning");
+    const topicEl = document.getElementById("modal-topic");
+    const exampleEl = document.getElementById("modal-example");
+    const metaAuthor = document.getElementById("modal-meta-author");
+    const metaCreated = document.getElementById("modal-meta-created");
+
+    const deleteForm = document.getElementById("deleteForm");
+    const deleteInput = document.getElementById("delete_id");
+
+    function setIfExists(id, value) {
+      const el = document.getElementById(id);
+      if (el) el.value = value || "";
+    }
+
+    function openModal(card) {
+      termCyrEl.textContent   = card.dataset.word   || "—";
+      termLatEl.textContent   = card.dataset.latin  || "—";
+      meaningEl.textContent   = card.dataset.meaning|| "—";
+      topicEl.textContent     = card.dataset.topic  || "—";
+      exampleEl.textContent   = card.dataset.example|| "—";
+
+      const author = card.dataset.author && card.dataset.author !== "—"
+        ? card.dataset.author
+        : "—";
+      metaAuthor.textContent  = author !== "—" ? `by ${author}` : "by —";
+
+      metaCreated.textContent = card.dataset.created || "";
+
+      deleteInput.value = card.dataset.id || "";
+
+      setIfExists("share-term_kk",  card.dataset.word);
+      setIfExists("share-term_lat", card.dataset.latin);
+      setIfExists("share-meaning",  card.dataset.meaning);
+      setIfExists("share-example",  card.dataset.example);
+
+      modal.classList.remove("hidden");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      closeBtn.focus();
+    }
+
+    function closeModal() {
+      modal.classList.add("hidden");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    document.querySelectorAll(".neo-card").forEach((card) => {
+      card.addEventListener("click", () => openModal(card));
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openModal(card);
+        }
+      });
+    });
+
+    closeBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!modal.classList.contains("hidden") && e.key === "Escape") {
+        closeModal();
+      }
+    });
+  });
+</script>
+
+
+{% endblock %}

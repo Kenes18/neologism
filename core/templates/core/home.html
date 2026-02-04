@@ -1,0 +1,89 @@
+{% extends 'base.html' %} {% block title %} Home · AI & Language {% endblock %}
+{% block content %}
+<section class="hero">
+  <h1 class="hero-title">The Role of AI in Shaping the Future of Language</h1>
+  <p class="hero-subtitle">
+    Explore how AI transforms translation, language learning, and communication
+    — with interactive demos, community contributions, and data-driven insights.
+  </p>
+  <div class="hero-actions">
+    <a
+      href="{% url 'wordlab:word_list' %}"
+      class="btn btn-primary"
+      aria-disabled="true"
+      title="Coming soon"
+    >
+      Explore Sections
+    </a>
+    <a
+      href="{% url 'neologism:neologism_home' %}"
+      class="btn btn-ghost"
+      aria-disabled="true"
+      title="Coming soon"
+    >
+      Create Content
+    </a>
+  </div>
+</section>
+
+<section class="section-cards" id="sections">
+  <h2 class="section-title">Sections</h2>
+  <div class="cards-grid">
+  {% if not user.is_authenticated %}
+  <a class="card" href="{% url 'account_signup' %}">
+    <div class="card-emoji">🔐</div>
+    <h3 class="card-title">Login / Register</h3>
+    <p class="card-text">
+      Sign in to contribute and manage your profile.
+    </p>
+  </a>
+{% endif %}
+
+
+    <a class="card" href="{% url 'wordlab:word_list' %}" title="Explore Word Lab">
+      <div class="card-emoji">📚</div>
+      <h3 class="card-title">Word Lab</h3>
+      <p class="card-text">
+        Explore, react, and discuss AI-generated Kazakh neologisms.
+      </p>
+    </a>
+
+    <a class="card" href="{% url 'neologism:neologism_home' %}">
+      <div class="card-emoji">✨</div>
+      <h3 class="card-title">Create</h3>
+      <p class="card-text">
+        Generate new Kazakh words with AI and share them in Word Lab.
+      </p>
+    </a>
+
+    <a class="card" href="{% url 'translation:home' %}">
+      <div class="card-emoji">🧠</div>
+      <h3 class="card-title">AI & Translation</h3>
+      <p class="card-text">
+        Articles, examples, and live translation demo.
+      </p>
+    </a>
+
+    <a class="card" href="{% url 'quiz:quiz_home' %}">
+  <div class="card-emoji">🎯</div>
+  <h3 class="card-title">Quiz</h3>
+  <p class="card-text">Ойнаңыз және жаңа сөздерді есте сақтаңыз!</p>
+</a>
+
+
+  </div>
+</section>
+
+
+<section class="section-info">
+  <h2 class="section-title">About the Project</h2>
+  <p class="muted">
+    This platform explores how artificial intelligence is transforming the way
+    humans communicate, learn, and translate languages. It aims to demonstrate
+    the growing role of AI in shaping linguistic diversity, cross-cultural
+    understanding, and education. The site includes interactive modules,
+    learning tools, and surveys that help users better understand the connection
+    between technology and language evolution.
+  </p>
+</section>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}Sign in{% endblock %}
+
+{% block content %}
+<section class="auth-container">
+  <div class="auth-card">
+    <h2 class="auth-title">🔐 Sign in to your account</h2>
+
+    <form method="post" class="auth-form">
+      {% csrf_token %}
+      {% if form.non_field_errors %}
+        <div class="auth-error">{{ form.non_field_errors }}</div>
+      {% endif %}
+
+      <div class="auth-field">
+        {{ form.login.errors }}
+        <input type="email" name="login" id="id_login" required
+               placeholder="Email address" value="{{ form.login.value|default_if_none:'' }}">
+      </div>
+
+      <div class="auth-field">
+        {{ form.password.errors }}
+        <input type="password" name="password" id="id_password" required placeholder="Password">
+      </div>
+
+      <div class="auth-field" style="display:flex;align-items:center;justify-content:space-between;margin-top:-4px;">
+        <label style="display:flex;align-items:center;gap:6px;">
+          <input type="checkbox" name="remember" style="width:16px;height:16px;cursor:pointer;">
+          <span style="font-size:0.9rem;color:#aaa;">Remember me</span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn-glow auth-btn">Sign in</button>
+    </form>
+
+    <p class="auth-note">
+      Don’t have an account yet?
+      <a href="{% url 'account_signup' %}" class="auth-link">Sign up</a>
+    </p>
+  </div>
+</section>
+{% endblock %}
+

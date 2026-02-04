@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}AI & Translation{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <h1 class="hero-title gradient-text">AI & Translation</h1>
+  <p class="hero-subtitle">
+    Discover how artificial intelligence bridges languages and cultures —
+    understanding meaning, emotion, and nuance beyond simple word-for-word translation.
+  </p>
+</section>
+
+<section class="section-info" style="text-align:center;max-width:800px;margin:auto;">
+  <h2 class="section-title">Overview</h2>
+  <p class="muted">
+    This section demonstrates how AI can translate text with context, tone, and emotion —
+    producing more natural and fluent results than traditional systems.
+  </p>
+</section>
+
+<section class="section-cards" style="margin-top:40px;">
+  <h2 class="section-title" style="text-align:center;">Try the AI Translator</h2>
+
+  <div class="translator-box">
+    <form method="post" class="translator-form">
+      {% csrf_token %}
+      <div class="form-group">
+        <label for="text">Your text</label>
+        <textarea 
+          name="text" 
+          id="text" 
+          rows="4" 
+          placeholder="Enter text to translate..."
+          required>{{ original_text }}</textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="target_lang">Target language</label>
+        <select name="target_lang" id="target_lang" required>
+          <option value="en" {% if target_lang == "en" %}selected{% endif %}>English</option>
+          <option value="ru" {% if target_lang == "ru" %}selected{% endif %}>Russian</option>
+          <option value="kk" {% if target_lang == "kk" %}selected{% endif %}>Kazakh</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn btn-primary full-width">
+        🔄 Translate with AI
+      </button>
+    </form>
+
+    {% if translated_text %}
+    <div class="translation-result">
+      <h3>Translation Result</h3>
+      <div class="result-box">
+        <p>{{ translated_text }}</p>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

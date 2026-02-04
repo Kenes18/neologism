@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}Sign up{% endblock %}
+
+{% block content %}
+<section class="auth-container">
+  <div class="auth-card">
+    <h2 class="auth-title">🪪 Create your account</h2>
+
+    <form method="post" class="auth-form">
+      {% csrf_token %}
+      {% if form.non_field_errors %}
+        <div class="auth-error">{{ form.non_field_errors }}</div>
+      {% endif %}
+
+      <div class="auth-field">
+        {{ form.email.errors }}
+        <input type="email" name="email" id="id_email" required
+               placeholder="Email address" value="{{ form.email.value|default_if_none:'' }}">
+      </div>
+
+      <div class="auth-field">
+        {{ form.password1.errors }}
+        <input type="password" name="password1" id="id_password1" required placeholder="Password">
+      </div>
+
+      <div class="auth-field">
+        {{ form.password2.errors }}
+        <input type="password" name="password2" id="id_password2" required placeholder="Confirm password">
+      </div>
+
+      <button type="submit" class="btn-glow auth-btn">Sign up</button>
+    </form>
+
+    <p class="auth-note">
+      Already have an account? <a href="{% url 'account_login' %}" class="auth-link">Sign in</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

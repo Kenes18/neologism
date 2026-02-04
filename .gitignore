@@ -1,0 +1,62 @@
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.log
+*.pot
+*.pyc
+
+# 🧩 Django
+db.sqlite3
+/staticfiles/
+/media/
+/migrations/__pycache__/
+/*.sqlite3
+.env
+.env.*
+!.env.example  # Разрешаем коммитить шаблон
+*.bak
+*.cache
+
+# 📦 Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+.venv/
+
+# 🧰 IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# 🍏 macOS system
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 🧱 Node.js (если используешь JS для фронта)
+node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# ⚙️ Build / deployment
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+*.egg
+
+# 🚀 Railway / Docker (если будет)
+railway.json
+docker-compose.yml
+Dockerfile
+
+# 🧩 Static cache
+/staticfiles/
+media/
+
